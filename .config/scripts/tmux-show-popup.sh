@@ -1,6 +1,6 @@
 #!/bin/bash
 
-session="_popup_$(tmux display -p '#S')"
+session="_popup_${1:-$(tmux display -p '#S')}"
 
 if ! tmux has -t "$session" 2>/dev/null; then
 	session_id="$(tmux new-session -dP -s "$session" -F '#{session_id}')"

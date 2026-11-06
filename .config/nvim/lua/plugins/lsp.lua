@@ -17,6 +17,7 @@ return { -- language support
 			"kotlin_language_server",
 			"lua_ls",
 			"ruff",
+			"basedpyright",
 			"rust_analyzer",
 			"sourcekit",
 			"ts_ls",

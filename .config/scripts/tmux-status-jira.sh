@@ -13,6 +13,6 @@ fi
 if [[ $key ]]; then
 	prefix=""
 	[[ $branch && -z $rest ]] && prefix=" "
-	printf '#[range=user|%s fg=#ca9ee6]%s%s#[norange default] ' "$key" "$prefix" "$key"
+	printf '#[range=user|%s fg=#7e98e8]%s%s#[norange default] ' "$key" "$prefix" "$key"
 fi
-[[ $rest ]] && printf '#[fg=#a6d189] %s#[default] ' "$rest"
+[[ $rest ]] && printf '#[fg=#938aa9] %s#[default] ' "$rest"

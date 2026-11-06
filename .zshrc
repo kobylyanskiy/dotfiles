@@ -112,3 +112,6 @@ function y() {
 	[ -n "$cwd" ] && [ "$cwd" != "$PWD" ] && builtin cd -- "$cwd" || exit
 	rm -f -- "$tmp"
 }
+
+# kind: use podman instead of the docker CLI (Rancher Desktop)
+export KIND_EXPERIMENTAL_PROVIDER=podman
