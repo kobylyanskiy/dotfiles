@@ -5,7 +5,7 @@ session="_claude_${src}"
 
 if ! tmux has -t "$session" 2>/dev/null; then
 	dir="$(tmux display -p -t "$src" '#{session_path}')"
-	id="$(tmux new-session -dP -s "$session" -c "$dir" -F '#{session_id}' claude)"
+	id="$(tmux new-session -dP -s "$session" -c "$dir" -F '#{session_id}' claude agents --cwd "$dir")"
 	tmux set-option -t "$id" key-table claudepop
 	tmux set-option -t "$id" status on
 	tmux set-option -t "$id" status-position top

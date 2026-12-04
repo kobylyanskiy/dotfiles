@@ -34,7 +34,7 @@ palette = 15=#d7d7d7
 
 command = /Users/kirill/.config/scripts/tmux-attach-last.sh
 macos-option-as-alt = true
-fullscreen = true
+fullscreen = false
 window-save-state = never
 confirm-close-surface = false
 
@@ -44,3 +44,5 @@ keybind = super+right=text:\x05
 keybind = alt+left=esc:b
 keybind = alt+right=esc:f
 keybind = alt+delete=esc:d
+window-padding-balance = true
+window-decoration = none
