@@ -18,6 +18,7 @@ return {
 			go = { "goimports", "gofmt" },
 			python = { "ruff_format", "ruff_fix", "ruff_organize_imports" },
 			rust = { "rustfmt", lsp_format = "fallback" },
+			zig = { "zigfmt" },
 			bash = { "shfmt" },
 			zsh = { "shfmt" },
 			sh = { "shfmt" },
@@ -34,7 +35,7 @@ return {
 			if vim.b[bufnr].autoformat == false or vim.g.autoformat == false then
 				return
 			end
-			return { timeout_ms = 500 }
+			return { timeout_ms = 500, lsp_format = "fallback" }
 		end,
 	},
 }

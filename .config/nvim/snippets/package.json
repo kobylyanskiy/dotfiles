@@ -35,6 +35,12 @@
 					"yaml"
 				],
 				"path": "./snippets/yaml.json"
+			},
+			{
+				"language": [
+					"python"
+				],
+				"path": "./snippets/python.json"
 			}
 		]
 	}
