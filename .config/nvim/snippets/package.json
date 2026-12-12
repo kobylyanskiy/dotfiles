@@ -37,6 +37,12 @@
 					"python"
 				],
 				"path": "./snippets/python.json"
+			},
+			{
+				"language": [
+					"zig"
+				],
+				"path": "./snippets/zig.json"
 			}
 		]
 	}
