@@ -19,11 +19,6 @@ selected=$({
 [[ $selected ]] || exit 0
 
 session=${selected##* }
-for f in "${TMPDIR:-/tmp}"/claude-waiting/*; do
-	IFS=$'\t' read -r state cwd _ 2>/dev/null <"$f" || continue
-	[[ $state == ✓* && $(basename "${cwd%%/.claude/*}" | tr . _) == "$session" ]] && rm -f "$f"
-done
-~/.config/scripts/claude/sync.sh
 client=$(tmux display -p '#{client_name}')
 tmux switch-client -t "=$session"
 tmux run-shell -b "sleep 0.1; tmux display-popup -c '$client' -w 80% -h 85% -b heavy -S fg=#d97757 -E ~/.config/scripts/popup.sh open claude '$session'"

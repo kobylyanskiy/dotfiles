@@ -34,6 +34,14 @@ if ! tmux has -t "=$session" 2>/dev/null; then
 	fi
 fi
 
+if [[ $kind == claude ]]; then
+	for f in "${TMPDIR:-/tmp}"/claude-waiting/*; do
+		IFS=$'\t' read -r state cwd _ 2>/dev/null <"$f" || continue
+		[[ $state == ✓* && $(basename "${cwd%%/.claude/*}" | tr . _) == "$src" ]] && rm -f "$f"
+	done
+	~/.config/scripts/claude/sync.sh
+fi
+
 if [[ $action == open ]]; then
 	exec tmux attach -t "=$session" >/dev/null
 fi
