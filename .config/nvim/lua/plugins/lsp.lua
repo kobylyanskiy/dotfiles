@@ -1,7 +1,9 @@
 return { -- language support
 	"neovim/nvim-lspconfig",
 	config = function()
-		vim.lsp.config("*", {})
+		vim.lsp.config("*", {
+			capabilities = { textDocument = { completion = { completionList = { applyKindSupport = false } } } },
+		})
 		vim.lsp.config("yamlls", {
 			settings = {
 				yaml = {

@@ -48,7 +48,12 @@ return {
 		sources = {
 			default = { "lsp", "path", "snippets", "buffer", "lazydev" },
 			providers = {
-				snippets = { score_offset = 10 },
+				snippets = {
+					score_offset = 10,
+					should_show_items = function(ctx)
+						return ctx.trigger.initial_kind ~= "trigger_character"
+					end,
+				},
 				lazydev = {
 					name = "LazyDev",
 					module = "lazydev.integrations.blink",
