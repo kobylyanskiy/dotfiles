@@ -1,4 +1,5 @@
 vim.keymap.set("n", "<leader>pv", vim.cmd.Ex)
+vim.keymap.set("n", "<leader>m", "<cmd>make<cr>", { desc = "Make / run" })
 
 vim.keymap.set("n", "<Up>", "<nop>")
 vim.keymap.set("n", "<Left>", "<nop>")
