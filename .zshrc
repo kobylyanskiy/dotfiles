@@ -115,3 +115,7 @@ function y() {
 
 # kind: use podman instead of the docker CLI (Rancher Desktop)
 export KIND_EXPERIMENTAL_PROVIDER=podman
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/kirill/.local/bin:$PATH"

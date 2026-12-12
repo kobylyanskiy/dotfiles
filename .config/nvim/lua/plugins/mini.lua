@@ -14,6 +14,7 @@ return {
 			replace = { prefix = "gR" },
 		})
 
+		require("mini.pairs").setup()
 		require("mini.splitjoin").setup()
 		require("mini.align").setup()
 		require("mini.move").setup()

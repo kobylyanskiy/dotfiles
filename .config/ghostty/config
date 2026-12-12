@@ -32,7 +32,7 @@ palette = 13=#c9b1ca
 palette = 14=#bebeda
 palette = 15=#d7d7d7
 
-command = /Users/kirill/.config/scripts/tmux-attach-last.sh
+command = /Users/kirill/.config/scripts/session/attach-last.sh
 macos-option-as-alt = true
 fullscreen = true
 window-save-state = never

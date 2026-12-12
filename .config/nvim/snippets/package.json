@@ -10,18 +10,14 @@
 			},
 			{
 				"language": [
-					"lua"
-				],
-				"path": "./lua.json"
-			},
-			{
-				"language": [
 					"go"
 				],
 				"path": "./snippets/go.json"
 			},
 			{
-				"language": "Terraform",
+				"language": [
+					"terraform"
+				],
 				"path": "./snippets/terraform.json"
 			},
 			{

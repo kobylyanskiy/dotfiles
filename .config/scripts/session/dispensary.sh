@@ -2,7 +2,9 @@
 
 selected=$(fd . "$HOME/documents" --type=dir --max-depth=2 --min-depth=2 --full-path |
 	sed "s|^$HOME/documents/||" |
-	sk --margin 10% --color="bw")
+	fzf --layout=reverse --margin=45%,30%,0,30% --info=hidden --no-separator --no-scrollbar \
+		--prompt='› ' --pointer=' ' --gutter=' ' --highlight-line \
+		--color='fg:#cdcdcd,bg:-1,fg+:#141414,bg+:#e6c384,hl:#e6c384,hl+:#141414,gutter:-1,prompt:#e6c384,pointer:#141414')
 [[ $selected ]] && selected="$HOME/documents/$selected"
 
 [[ ! $selected ]] && exit 0

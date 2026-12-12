@@ -7,7 +7,9 @@ return {
 			"L3MON4D3/LuaSnip",
 			version = "v2.*",
 			build = "make install_jsregexp",
+			dependencies = { "rafamadriz/friendly-snippets" },
 			config = function()
+				require("luasnip.loaders.from_vscode").lazy_load()
 				require("luasnip.loaders.from_vscode").lazy_load({
 					paths = { vim.fn.stdpath("config") .. "/snippets" },
 				})
@@ -46,6 +48,7 @@ return {
 		sources = {
 			default = { "lsp", "path", "snippets", "buffer", "lazydev" },
 			providers = {
+				snippets = { score_offset = 10 },
 				lazydev = {
 					name = "LazyDev",
 					module = "lazydev.integrations.blink",
