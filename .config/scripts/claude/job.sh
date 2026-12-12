@@ -15,7 +15,7 @@ if [[ -n $sid ]]; then
 		:
 	else
 		mkdir -p "$dir"
-		jq -r --arg s "$state" --arg k "$key" '[$s, .cwd, .transcript_path, $k] | @tsv' <<<"$input" >"$dir/$sid"
+		jq -r --arg s "$state" --arg k "$key" --arg p "$CLAUDE_PROJECT_DIR" '[$s, (if $p != "" then $p else .cwd end), .transcript_path, $k] | @tsv' <<<"$input" >"$dir/$sid"
 	fi
 	(~/.config/scripts/claude/sync.sh >/dev/null 2>&1 &)
 fi
